@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+  <!-- TimeChain Partners Logo v2: Interlocking chain links forming infinity/time loop -->
+  
+  <!-- Left chain link (representing past/history) -->
+  <ellipse cx="18" cy="25" rx="12" ry="9" fill="none" stroke="#7092BE" stroke-width="3"/>
+  
+  <!-- Right chain link (representing future) -->
+  <ellipse cx="32" cy="25" rx="12" ry="9" fill="none" stroke="#BF6829" stroke-width="3"/>
+  
+  <!-- Center overlap creates the chain connection -->
+  <!-- Cover the overlap intersection for interlocking effect -->
+  <path d="M23 18 Q25 25 23 32" fill="none" stroke="#111111" stroke-width="4"/>
+  <path d="M23 18 Q25 25 23 32" fill="none" stroke="#BF6829" stroke-width="3"/>
+  
+  <!-- Small block in center (the "now" moment in the chain) -->
+  <rect x="22" y="22" width="6" height="6" rx="1" fill="#BF6829"/>
+</svg>

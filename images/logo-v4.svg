@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+  <!-- TimeChain Partners Logo v4: Hexagonal blocks stacking (blockchain visual) with time arrow -->
+  
+  <!-- Stack of hexagonal blocks (like a growing blockchain) -->
+  
+  <!-- Bottom block (foundation/genesis) -->
+  <polygon points="25,42 15,36 15,26 25,20 35,26 35,36" fill="#7C7D7F" opacity="0.5"/>
+  
+  <!-- Middle block -->
+  <polygon points="25,34 15,28 15,18 25,12 35,18 35,28" fill="#7092BE" opacity="0.7"/>
+  
+  <!-- Top block (current/latest - emphasized) -->
+  <polygon points="25,26 15,20 15,10 25,4 35,10 35,20" fill="#BF6829"/>
+  
+  <!-- Upward arrow through blocks (time progression / growth) -->
+  <path d="M25 44 L25 6" stroke="#FEFEFC" stroke-width="2" stroke-dasharray="2,3" opacity="0.5"/>
+  
+  <!-- Arrow head at top -->
+  <polygon points="25,2 21,8 29,8" fill="#BF6829"/>
+  
+  <!-- Hash lines on top block -->
+  <line x1="21" y1="12" x2="29" y2="12" stroke="#FEFEFC" stroke-width="1" opacity="0.7"/>
+  <line x1="22" y1="16" x2="27" y2="16" stroke="#FEFEFC" stroke-width="1" opacity="0.7"/>
+</svg>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeChain Partners - Logo Options</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            background: #111111;
+            color: #FEFEFC;
+            padding: 40px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #BF6829;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .logo-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+        }
+        .logo-card:hover {
+            border-color: #BF6829;
+        }
+        .logo-card h3 {
+            margin-bottom: 20px;
+            color: #7C7D7F;
+        }
+        .logo-preview {
+            background: #111111;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .logo-preview img {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto;
+        }
+        .logo-preview-sm {
+            background: #0a0a0a;
+            padding: 15px 20px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            justify-content: center;
+        }
+        .logo-preview-sm img {
+            width: 40px;
+            height: 40px;
+        }
+        .logo-preview-sm span {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+        .accent { color: #BF6829; }
+        .description {
+            color: #7C7D7F;
+            font-size: 0.9rem;
+            margin-top: 15px;
+        }
+        .current {
+            border: 2px solid #BF6829;
+            position: relative;
+        }
+        .current::after {
+            content: "CURRENTLY ACTIVE";
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #BF6829;
+            color: #111;
+            padding: 4px 12px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>TimeChain Partners Logo Options</h1>
+    
+    <div class="grid">
+        <div class="logo-card">
+            <h3>Version 1: Clock Chain</h3>
+            <div class="logo-preview">
+                <img src="images/logo.svg" alt="Logo v1">
+            </div>
+            <div class="logo-preview-sm">
+                <img src="images/logo.svg" alt="Logo v1">
+                <span>TimeChain<span class="accent">Partners</span></span>
+            </div>
+            <p class="description">Chain links forming a clock face with a block at center</p>
+        </div>
+        
+        <div class="logo-card">
+            <h3>Version 2: Infinity Chain</h3>
+            <div class="logo-preview">
+                <img src="images/logo-v2.svg" alt="Logo v2">
+            </div>
+            <div class="logo-preview-sm">
+                <img src="images/logo-v2.svg" alt="Logo v2">
+                <span>TimeChain<span class="accent">Partners</span></span>
+            </div>
+            <p class="description">Interlocking links creating an infinity/eternal chain symbol</p>
+        </div>
+        
+        <div class="logo-card">
+            <h3>Version 3: Block Sequence</h3>
+            <div class="logo-preview">
+                <img src="images/logo-v3.svg" alt="Logo v3">
+            </div>
+            <div class="logo-preview-sm">
+                <img src="images/logo-v3.svg" alt="Logo v3">
+                <span>TimeChain<span class="accent">Partners</span></span>
+            </div>
+            <p class="description">Three connected blocks with time arrow pointing upward</p>
+        </div>
+        
+        <div class="logo-card current">
+            <h3>Version 4: Hex Stack</h3>
+            <div class="logo-preview">
+                <img src="images/logo-v4.svg" alt="Logo v4">
+            </div>
+            <div class="logo-preview-sm">
+                <img src="images/logo-v4.svg" alt="Logo v4">
+                <span>TimeChain<span class="accent">Partners</span></span>
+            </div>
+            <p class="description">Hexagonal blocks stacking upward with growth arrow</p>
+        </div>
+        
+        <div class="logo-card">
+            <h3>Version 5: Hourglass</h3>
+            <div class="logo-preview">
+                <img src="images/logo-v5.svg" alt="Logo v5">
+            </div>
+            <div class="logo-preview-sm">
+                <img src="images/logo-v5.svg" alt="Logo v5">
+                <span>TimeChain<span class="accent">Partners</span></span>
+            </div>
+            <p class="description">Hourglass shape with Bitcoin symbol at center</p>
+        </div>
+    </div>
+</body>
+</html>

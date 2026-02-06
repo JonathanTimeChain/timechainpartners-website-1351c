@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+  <!-- TimeChain Partners Logo v3: Three connected blocks with clock hand -->
+  
+  <!-- Background subtle circle -->
+  <circle cx="25" cy="25" r="23" fill="none" stroke="#BF6829" stroke-width="1" opacity="0.2"/>
+  
+  <!-- Three chain blocks in sequence -->
+  <!-- Block 1 (past) -->
+  <rect x="6" y="20" width="10" height="10" rx="2" fill="#7C7D7F"/>
+  
+  <!-- Block 2 (present - highlighted) -->
+  <rect x="20" y="20" width="10" height="10" rx="2" fill="#BF6829"/>
+  
+  <!-- Block 3 (future) -->
+  <rect x="34" y="20" width="10" height="10" rx="2" fill="#7C7D7F"/>
+  
+  <!-- Chain connections -->
+  <line x1="16" y1="25" x2="20" y2="25" stroke="#99D9EA" stroke-width="2"/>
+  <line x1="30" y1="25" x2="34" y2="25" stroke="#99D9EA" stroke-width="2"/>
+  
+  <!-- Clock hand from center block pointing up (time progression) -->
+  <line x1="25" y1="20" x2="25" y2="8" stroke="#BF6829" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Small dot at top of clock hand -->
+  <circle cx="25" cy="7" r="2" fill="#BF6829"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50" width="50" height="50">
+  <!-- TimeChain Partners Logo v5: Hourglass made of chain links -->
+  
+  <!-- Top triangle (past blocks) -->
+  <polygon points="10,8 40,8 25,22" fill="#7092BE" opacity="0.8"/>
+  
+  <!-- Bottom triangle (future blocks) -->
+  <polygon points="10,42 40,42 25,28" fill="#7092BE" opacity="0.8"/>
+  
+  <!-- Center connection point (the present moment - orange accent) -->
+  <circle cx="25" cy="25" r="5" fill="#BF6829"/>
+  
+  <!-- Frame/border of hourglass -->
+  <path d="M8,6 L42,6 L42,10 L27,24 L27,26 L42,40 L42,44 L8,44 L8,40 L23,26 L23,24 L8,10 Z" 
+        fill="none" stroke="#BF6829" stroke-width="2"/>
+  
+  <!-- Small Bitcoin "B" hint in center -->
+  <text x="25" y="28" font-family="Arial, sans-serif" font-size="8" font-weight="bold" 
+        fill="#FEFEFC" text-anchor="middle">₿</text>
+</svg>
