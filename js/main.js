@@ -44,23 +44,31 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     });
     
-    // Form submission handler (placeholder)
+    // Form submission handler (Netlify Forms)
     const contactForm = document.querySelector('.contact-form');
     
     if (contactForm) {
         contactForm.addEventListener('submit', function(e) {
             e.preventDefault();
             
-            // Get form data
             const formData = new FormData(contactForm);
-            const data = Object.fromEntries(formData);
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            if (submitBtn) submitBtn.disabled = true;
             
-            // TODO: Send to backend
-            console.log('Form submitted:', data);
-            
-            // Show success message (placeholder)
-            alert('Thank you for your interest! We\'ll be in touch soon.');
-            contactForm.reset();
+            fetch('/', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                body: new URLSearchParams(formData).toString()
+            }).then(function(res) {
+                if (!res.ok) throw new Error('Form submission failed: ' + res.status);
+                alert('Thank you for your interest! We\'ll be in touch soon.');
+                contactForm.reset();
+            }).catch(function(err) {
+                console.error(err);
+                alert('Sorry, we couldn\'t send your message. Please email us directly at support@timechainpartners.com.');
+            }).finally(function() {
+                if (submitBtn) submitBtn.disabled = false;
+            });
         });
     }
     
